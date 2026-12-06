@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment, secrets, and local databases
+.env
+.env.*
+!.env.example
+.opencal_vault.json
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+src-tauri/WixTools/
+src-tauri/gen/schemas/
+
+# Android / Capacitor build artifacts & local paths
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/res/xml/config.xml
+
+# Packaged binaries & signing keys
+*.apk
+*.aab
+*.deb
+*.rpm
+*.AppImage
+*.dmg
+*.msi
+*.exe
+*.jks
+*.keystore
+*.p12
+
+# Local editors, Obsidian vault metadata, and OS files
+.obsidian/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+.DS_Store
+Thumbs.db

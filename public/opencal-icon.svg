@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="opencalRingGrad" x1="250" y1="395" x2="405" y2="305" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#6EE7B7" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="#0F0F11" />
+
+  <path
+    d="M 386.7 325.5 A 148 148 0 1 1 386.7 186.5"
+    fill="none"
+    stroke="url(#opencalRingGrad)"
+    stroke-width="44"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M 398 186 Q 398 256 466 256 Q 398 256 398 326 Q 398 256 330 256 Q 398 256 398 186 Z"
+    fill="#FFFFFF"
+    stroke="#0F0F11"
+    stroke-width="14"
+    stroke-linejoin="round"
+    paint-order="stroke"
+  />
+</svg>
